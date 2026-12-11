@@ -1,5 +1,5 @@
 #EXTM3U 
-#EXTINF:-1 tvg-id="MTA1World.uk" tvg-logo="https://i.postimg.cc/ZYQhv8Cp/mta1world.png" ,MTA1 Word
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/MTA1_WORLD_Logo.png" ,MTA1 Word
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-id="MTA2Europe.uk" tvg-logo="https://i.imgur.com/aVts0sz.png" ,MTA2 Europe
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
@@ -15,5 +15,5 @@ https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-id="MTA8America.uk" tvg-logo="https://i.imgur.com/CF6X9wB.png" ,MTA8 America
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8
-#EXTINF:-1 tvg-id="https://images.mta.tv/mtatv-static-content/media/live/al-quran.png" ,MTA8 Quran
+#EXTINF:-1 tvg-id= tvg-logo="https://images.mta.tv/mtatv-static-content/media/live/al-quran.png" ,MTA8 Quran
 https://f42ea699f97a6efb405b9e69904430fe.4gfbw5.channel-assembly.mediatailor.eu-west-1.amazonaws.com/v1/channel/QuranLive/index.m3u8
